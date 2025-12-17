@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Namaste Rajasthan Travels | Taxi & Tours</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+:root {
+    --primary-gold: #D4AF37;
+    --deep-teal: #004d4d;
+    --off-white: #fcfaf7;
+    --dark-text: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: var(--off-white);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 8%;
+    background: white;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--deep-teal);
+}
+
+.logo span {
+    color: var(--primary-gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-text);
+    font-weight: 500;
+}
+
+/* HERO */
+header {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.8rem;
+}
+
+/* SECTIONS */
+.section {
+    padding: 4rem 8%;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-header h2 {
+    color: var(--deep-teal);
+    font-size: 2.2rem;
+}
+
+/* DESTINATIONS */
+.dest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.dest-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border-left: 5px solid var(--primary-gold);
+    transition: transform 0.3s ease;
+}
+
+.dest-card:hover {
+    transform: translateY(-6px);
+}
+
+.dest-card h3 {
+    color: var(--deep-teal);
+    margin-bottom: 8px;
+}
+
+/* RATE TABLE */
+.table-container {
+    background: white;
+    border-radius: 10px;
+    overflow-x: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: var(--deep-teal);
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.tag-price {
+    color: var(--deep-teal);
+    font-weight: bold;
+}
+
+/* BOOKING */
+.quote-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 1rem;
+    width: 100%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+}
+
+@media(max-width:768px) {
+    .quote-container {
+        grid-template-columns: 1fr;
+    }
+    .nav-links {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">NAMASTE <span>RAJASTHAN</span></div>
+    <ul class="nav-links">
+        <li><a href="#destinations">Places</a></li>
+        <li><a href="#rates">Rates</a></li>
+        <li><a href="#inquiry">Book</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div>
+        <h1>Explore Royal Rajasthan</h1>
+        <p>Taxi • Tours • Sightseeing</p>
+    </div>
+</header>
+
+<section id="destinations" class="section">
+<div class="section-header">
+    <h2>Places to Visit</h2>
+    <p>Top tourist destinations of Rajasthan</p>
+</div>
+
+<div class="dest-grid">
+    <div class="dest-card"><h3>Udaipur</h3><p>City of Lakes famous for Lake Pichola, City Palace and romantic heritage.</p></div>
+    <div class="dest-card"><h3>Jaipur</h3><p>Pink City with Amber Fort, Hawa Mahal and royal culture.</p></div>
+    <div class="dest-card"><h3>Jodhpur</h3><p>Blue City known for Mehrangarh Fort and desert charm.</p></div>
+    <div class="dest-card"><h3>Jaisalmer</h3><p>Golden City famous for Thar Desert and Sam Sand Dunes.</p></div>
+    <div class="dest-card"><h3>Pushkar</h3><p>Holy town with Brahma Temple and Pushkar Lake.</p></div>
+    <div class="dest-card"><h3>Ajmer</h3><p>Pilgrimage city famous for Ajmer Sharif Dargah.</p></div>
+    <div class="dest-card"><h3>Ranthambore</h3><p>Wildlife destination popular for tiger safaris.</p></div>
+    <div class="dest-card"><h3>Mount Abu</h3><p>Only hill station of Rajasthan with Dilwara Temples.</p></div>
+    <div class="dest-card"><h3>Bikaner</h3><p>Famous for Junagarh Fort and camel breeding farm.</p></div>
+    <div class="dest-card"><h3>Khatu Shyam Ji</h3><p>Major religious destination for Lord Shyam devotees.</p></div>
+</div>
+</section>
+
+<section id="rates" class="section">
+<div class="section-header">
+    <h2>Taxi Rates</h2>
+</div>
+
+<div class="table-container">
+<table>
+<tr><th>Vehicle</th><th>Seating</th><th>Rate / KM</th></tr>
+<tr><td>Sedan</td><td>4+1</td><td class="tag-price">₹11–₹13</td></tr>
+<tr><td>SUV</td><td>6+1</td><td class="tag-price">₹14–₹16</td></tr>
+<tr><td>Innova Crysta</td><td>7+1</td><td class="tag-price">₹18–₹22</td></tr>
+</table>
+</div>
+</section>
+
+<section id="inquiry" class="section">
+<div class="section-header">
+    <h2>Book Your Ride</h2>
+</div>
+
+<div class="quote-container">
+<div>
+    <p>✔ No hidden charges<br>✔ AC cabs<br>✔ Professional drivers</p>
+</div>
+
+<form>
+    <div class="form-group">
+        <input type="text" placeholder="Your Name">
+    </div>
+    <div class="form-group">
+        <select>
+            <option>Jaipur Sightseeing</option>
+            <option>Jaipur to Udaipur</option>
+            <option>Jaipur to Jodhpur</option>
+            <option>Jaipur to Jaisalmer</option>
+        </select>
+    </div>
+    <button class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> Book on WhatsApp
+    </button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2025 Namaste Rajasthan Travels | Contact: +91 89552299556</p>
+</footer>
+
+</body>
+</html>
